@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="MangaApp.API/MangaApp.API.csproj" />
+  <Project Path="MangaApp.Core/MangaApp.Core.csproj" />
+  <Project Path="MangaApp.Infrastructure/MangaApp.Infrastructure.csproj" />
+</Solution>

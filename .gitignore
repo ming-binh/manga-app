@@ -1,0 +1,50 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+bin/
+obj/
+out/
+publish/
+
+# .NET local tooling
+.dotnet/
+.dotnet-cli-home/
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+
+# React / Node / Vite
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+artifacts/
+
+# Generated frontend output
+MangaApp.API/wwwroot/assets/
+MangaApp.API/wwwroot/index.html
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE / tooling
+.idea/
+.vscode/
+*.code-workspace
